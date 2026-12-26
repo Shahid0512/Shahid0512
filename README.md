@@ -1,12 +1,21 @@
-- 👋 Hi, I’m @Shahid0512
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning Software testing ...
-- 💞️ I’m looking to collaborate on Agile software tester  ...
-- 📫 How to reach me:shahid_mahmood1986@yahoo.com  ...
-- 😄 Pronouns:Shah id  ...
-- ⚡ Fun fact: ...
+# Hi, I’m Shahid 👋
 
-<!---
-Shahid0512/Shahid0512 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Certified QA Tester with hands-on experience in manual website testing, front-end development, and IT support.
+
+## Focus areas
+
+- Manual website testing
+- Front-end development
+- IT support
+
+## Currently learning
+
+- Software testing
+
+## Collaboration
+
+Interested in collaborating on Agile software testing.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/shahid-mahmood-562714315/)
