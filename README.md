@@ -1,12 +1,13 @@
 # Hi, I’m Shahid 👋
 
-Certified QA Tester with hands-on experience in manual website testing, front-end development, and IT support.
+Certified QA Tester with hands-on experience in manual website testing, front-end development, IT support, and web services.
 
 ## Focus areas
 
 - Manual website testing
 - Front-end development
 - IT support
+- Web services
 
 ## Currently learning
 
